@@ -1,6 +1,6 @@
 👋 Hey, I’m Arham Bandi
 
-🎓 First-year undergrad at IIT Bombay
+🎓 Second-year undergrad at IIT Bombay
 🔧 Major: Mechanical Engineering (but secretly in love with code)
 
 📫 Let’s Connect
