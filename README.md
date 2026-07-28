@@ -7,4 +7,4 @@
 
 GitHub is where I’ll be sharing my journey 🚀
 
-Always open to ideas, feedback, and collabs!
+Always open to ideas, feedback, and collabs! (Yo  I read this after a year and this so AI generated sorry if you read this)
